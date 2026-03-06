@@ -1,0 +1,11 @@
+[
+  {"id": "svc-001", "name": "Email",           "status": "healthy",   "uptime": 99.95, "incidents": 0, "lastCheckSeconds": 20},
+  {"id": "svc-002", "name": "Drive",           "status": "degraded",  "uptime": 96.3,  "incidents": 1, "lastCheckSeconds": 35},
+  {"id": "svc-003", "name": "CRM",             "status": "healthy",   "uptime": 99.7,  "incidents": 0, "lastCheckSeconds": 25},
+  {"id": "svc-004", "name": "Chat",            "status": "downgrade", "uptime": 88.4,  "incidents": 3, "lastCheckSeconds": 90},
+  {"id": "svc-005", "name": "API Gateway",     "status": "healthy",   "uptime": 99.9,  "incidents": 0, "lastCheckSeconds": 30},
+  {"id": "svc-006", "name": "Database Cluster","status": "degraded",  "uptime": 97.5,  "incidents": 2, "lastCheckSeconds": 45},
+  {"id": "svc-007", "name": "CDN Service",     "status": "healthy",   "uptime": 99.99, "incidents": 0, "lastCheckSeconds": 15},
+  {"id": "svc-008", "name": "Auth Service",    "status": "downgrade", "uptime": 85.2,  "incidents": 5, "lastCheckSeconds": 120},
+  {"id": "svc-009", "name": "Storage Service", "status": "healthy",   "uptime": 99.8,  "incidents": 1, "lastCheckSeconds": 60}
+]
